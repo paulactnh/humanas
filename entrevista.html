@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./icon_livro.png" type="image/png">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <script src="prog.js" defer></script>
+    <title>Entrevista</title>
+</head>
+<body>
+    <header>
+        <div class="menu-container">
+            <h1 class="logo">Entrevista com Diderot</h1>
+            <select id="menu-select" aria-label="Escolha sua página" onchange="location = this.value;">
+                <option disabled selected>Escolha sua página</option>
+                <option value="./index.html">🏠 Home</option>
+                <option value="./biografia.html">📖 Biografia</option>
+                <option value="./entrevista.html">🎤 Entrevista</option>
+                <option value="./reportagem.html">📰 Reportagem</option>
+                <option value="./editorial.html">✒️ Editorial</option>
+                <option value="./referencias.html">🗂️ Referências</option>
+            </select>
+        </div>
+    </header>
+
+    <section class="hero-hero">
+        <h2>Entrevista com Denis Diderot</h2>
+        <p>Já pensou como seria entrevistar Denis Diderot sobre temas atuais? No vídeo abaixo, você pode conferir uma simulação dessa experiência única! Com Diderot expondo sua opinião sobre a guerra entre Palestina e Israel.</p>
+    </section>
+    <main>
+        <div class="container10">
+            <hr>
+            <section class="temas-redacao">
+                <div class="text-panel">
+                    <video controls>
+                    <source src="VID-20250822-WA0001.mp4" type="video/mp4">
+                    Seu navegador não suporta a reprodução de vídeo.
+                    </video>
+                    <div class="botoes-voltar">
+                        <a href="./index.html" class="btn">Voltar ao início</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <hr>
+        <p>by Clarice Heitmann e Paula Ferreira Coutinho - 2B &copy; &trade;</p>
+    </footer>
+</body>
+</html>
