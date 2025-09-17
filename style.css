@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    
+}
+
+img, iframe{
+    width: 310px;
+    max-height: 700px;
+    align-items: center;
+
+}
+
+body {
+    width: 390px;
+    height: 844px;
+    font-family: 'Merriweather', serif;
+    background-color: #f5f0e6; 
+    color: #4b3b2a; 
+    line-height: 1.7;
+
+    /* Imagem de fundo */
+    background-image: url('./amsterdam vandaag.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+
+header {
+    background-color: #6e2c23; 
+    color: #f5f0e6;
+    padding: 1.2rem;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+header .logo {
+    font-size: 2rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 0.5rem;
+}
+
+#menu-select {
+    padding: 0.5rem;
+    border-radius: 8px;
+    border: none;
+    font-family: 'Merriweather', serif;
+}
+
+/* ===== titulo Sections ===== */
+.titulo {
+    color: #fdf1d6;
+    text-align: center;
+    padding: 5rem 2rem;
+    text-shadow: 1px 1px 2px #3b2a1a;
+}
+
+.titulo h2{
+    font-size: 2.8rem;
+    margin-bottom: 1rem;
+    background-color: rgba(255, 248, 220, 0.9);
+}
+
+.titulo p{
+    font-size: 1.2rem;
+}
+
+h2 {
+    color: #6e2c23;
+    border-radius: 8px;
+    text-shadow: 1px 1px 2px #d4b483; 
+    font-size: 2rem;
+    font-weight: 700;
+    margin-top: 2rem;
+}
+
+/* ===== Containers ===== */
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 2rem 1rem;
+}
+
+/* ===== Fundo legível atrás dos textos ===== */
+.text-panel,
+.temas-redacao .align,
+.intro,
+.biografia-texto {
+    background-color: rgba(253, 241, 214, 0.85); 
+    border-radius: 12px;
+    box-shadow: 3px 3px 12px rgba(0,0,0,0.2);
+}
+ 
+
+
+blockquote {
+    border-left: 4px solid #8b5e3c;
+    margin: 1rem 0;
+    padding-left: 1rem;
+    font-style: italic;
+    color: #50201a;
+}
+
+
+
+.card {
+    background: #fdf1d6; 
+    border-radius: 12px;
+    padding: 1.5rem;
+    width: 280px;
+    box-shadow: 3px 3px 8px rgba(0,0,0,0.2);
+    text-align: center;
+    border: 2px solid #d4b483;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+ h3{
+    color: #6e2c23;
+    font-weight: bold;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    background-color: #6e2c23;
+    color: #fdf1d6;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background-color:#6e2c23;;
+    color: #fdf1d6;
+    font-size: 0.9rem;
+    border-top: 1px solid #70432b;
+}
+
+
+section {
+    margin-bottom: 2rem;
+}
+
+.text-panel{
+        padding: 20px;             
+        background: rgba(255, 248, 220, 0.9); 
+        text-align: left;
+        margin: 1rem;
+        
+}
+
+footer hr {
+    display: none;
+}
