@@ -4,18 +4,29 @@
     
 }
 
-img, iframe{
-    width: 310px;
+img, iframe, video{
+    width: 300px;
     max-height: 700px;
-    align-items: center;
+    border: solid transparent 10px;
+}
 
+.text-panel{
+    display: flex;
+    flex-direction: column;
+}
+
+.referencias ul{
+    border-left: 35px solid transparent;
+    
+}
+.referencias a{
+    color: #4b3b2a;
 }
 
 body {
-    width: 390px;
-    height: 844px;
+    max-width: 390px;
+    max-height: 844px;
     font-family: 'Merriweather', serif;
-    background-color: #f5f0e6; 
     color: #4b3b2a; 
     line-height: 1.7;
 
@@ -50,18 +61,19 @@ header .logo {
     font-family: 'Merriweather', serif;
 }
 
-/* ===== titulo Sections ===== */
 .titulo {
     color: #fdf1d6;
     text-align: center;
-    padding: 5rem 2rem;
+    padding: 2rem 2.5rem;
     text-shadow: 1px 1px 2px #3b2a1a;
+    max-width: 310px;
 }
 
 .titulo h2{
-    font-size: 2.8rem;
-    margin-bottom: 1rem;
+    font-size: 2rem;
     background-color: rgba(255, 248, 220, 0.9);
+    padding: 0.5rem;
+    
 }
 
 .titulo p{
@@ -71,29 +83,27 @@ header .logo {
 h2 {
     color: #6e2c23;
     border-radius: 8px;
-    text-shadow: 1px 1px 2px #d4b483; 
+    text-shadow: 1px 1px 2px #000000; 
     font-size: 2rem;
     font-weight: 700;
-    margin-top: 2rem;
+    padding: 1rem;
 }
 
-/* ===== Containers ===== */
 .container {
     max-width: 900px;
     margin: auto;
     padding: 2rem 1rem;
 }
 
-/* ===== Fundo legível atrás dos textos ===== */
 .text-panel,
 .temas-redacao .align,
 .intro,
 .biografia-texto {
-    background-color: rgba(253, 241, 214, 0.85); 
+    background-color: rgba(247, 232, 197, 0.85); 
     border-radius: 12px;
     box-shadow: 3px 3px 12px rgba(0,0,0,0.2);
+    
 }
- 
 
 
 blockquote {
@@ -111,10 +121,14 @@ blockquote {
     border-radius: 12px;
     padding: 1.5rem;
     width: 280px;
-    box-shadow: 3px 3px 8px rgba(0,0,0,0.2);
     text-align: center;
     border: 2px solid #d4b483;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+section.cards{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 
@@ -145,10 +159,6 @@ footer {
     border-top: 1px solid #70432b;
 }
 
-
-section {
-    margin-bottom: 2rem;
-}
 
 .text-panel{
         padding: 20px;             
